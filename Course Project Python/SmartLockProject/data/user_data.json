@@ -1,0 +1,34 @@
+{
+    "users": [
+        {
+            "username": "admin",
+            "pin": "1234",
+            "auth_type": "multi-factor",
+            "is_admin": true
+        },
+        {
+            "username": "Apurva",
+            "pin": "9673",
+            "auth_type": "PIN",
+            "is_admin": false
+        },
+        {
+            "username": "Atharva",
+            "pin": "8237",
+            "auth_type": "multi-factor",
+            "is_admin": false
+        },
+        {
+            "username": "Hemant",
+            "pin": "9922",
+            "auth_type": "multi-factor",
+            "is_admin": false
+        },
+        {
+            "username": "Harshwardhan",
+            "pin": "1111",
+            "auth_type": "multi-factor",
+            "is_admin": false
+        }
+    ]
+}
